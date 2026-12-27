@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "蓝猫捧着咖啡，粉猫端着牛奶。两只猫躲在杯子后面，假装没在看对方。\n\n在表盘编辑中切换蓝猫咖啡和粉猫牛奶。蓝猫放左边，粉猫放右边，就能看见它们对望。上排显示小时，下排显示分钟，底部显示月日。",
+    "icon" : "media/icon.png",
+    "id" : "979817091564",
+    "name" : "偷看你",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
